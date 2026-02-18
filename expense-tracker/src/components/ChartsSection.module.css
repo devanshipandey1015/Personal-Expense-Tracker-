@@ -1,0 +1,53 @@
+.section {
+  background: var(--card-bg);
+  border-radius: var(--card-radius);
+  padding: var(--card-padding);
+  border: 1px solid var(--border);
+}
+
+.title {
+  margin: 0 0 var(--space-4);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.subtitle {
+  margin: 0 0 var(--space-2);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.empty {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-6);
+}
+
+.chartBox {
+  min-width: 0;
+}
+
+.chartWrap {
+  height: 220px;
+  position: relative;
+}
+
+.lineWrap {
+  height: 240px;
+  position: relative;
+}
+
+.noData {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin: 0;
+  padding: var(--space-6) 0;
+}

@@ -1,0 +1,45 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  flex-wrap: wrap;
+}
+
+.hidden {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.button {
+  padding: var(--space-1) var(--space-2);
+  font-size: 13px;
+  font-weight: 500;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color var(--transition-normal), background-color var(--transition-fast);
+}
+
+.button:hover:not(:disabled) {
+  color: var(--text);
+  background: var(--bg);
+}
+
+.button:active:not(:disabled) {
+  background: var(--border);
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.message {
+  font-size: 13px;
+  color: var(--text-muted);
+}
