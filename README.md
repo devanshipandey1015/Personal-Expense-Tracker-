@@ -1,3 +1,6 @@
+
+<img width="1883" height="910" alt="image" src="https://github.com/user-attachments/assets/96cf9253-5f0c-4588-bc9d-29e11749c5f2" />
+
 # Expense Tracker
 
 A minimal personal expense tracker built with **React**, **TypeScript**, **Vite**, and **Chart.js**. All data is stored in the browser (localStorage); no backend required.
